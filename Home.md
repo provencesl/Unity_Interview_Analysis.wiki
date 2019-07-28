@@ -33,7 +33,7 @@
 * 强联网(Socket)
 * 弱联网(WebSocket)
 
-AssertBundle框架：
+## AssertBundle框架：
 AssertBundle将资源达成多个A/B包，通过网络下载新的A/B包代替本地旧包。
 
 ## 具体知识点：

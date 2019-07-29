@@ -16,6 +16,7 @@ FixedUpdate和Update的区别
 Awake(),Start()的函数功能
 
 UI:
+unity 實現UI元素跟隨3D物體
 Culling Mask原理 
 Texture,Image和Sprite区别
 

@@ -6,22 +6,23 @@
 
 
 
-动画：
+## 动画：
 Animation的5个方法
 
 
 
-生命周期:
-FixedUpdate和Update的区别
-Awake(),Start()的函数功能
+## 生命周期:
+* FixedUpdate和Update的区别
+* Awake(),Start()的函数功能
 
-UI:
-unity 實現UI元素跟隨3D物體
-Culling Mask原理 
-Texture,Image和Sprite区别
+## UI:
+* unity 實現UI元素跟隨3D物體
+* Culling Mask原理 
+* Texture,Image和Sprite区别
 
-
-
+## 数学基础：
+* 线性差值函数Lerp()
+* 空间旋转：变换矩阵,欧拉角，四元数
 
 
 

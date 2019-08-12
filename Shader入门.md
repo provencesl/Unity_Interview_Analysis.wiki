@@ -5,6 +5,31 @@ Shader主要分为三类：
 2）顶点着色器
 3）表面着色器
 
+固定渲染管线的核心：
+Material{}以及SetTexture[_MainTex]{}
+
+顶点和片段着色器核心：
+CGPROGRAM
+＃pragma vertex vert
+＃pragma fragment frag
+＃include "UnityCG.cginc"
+ENDCG
+
+表面着色器的核心：
+1.表面着色器使用Unity3D自带光照模型Lambert，也不做顶点处理，只需要一个表面处理函数surf即可。
+CGPROGRAM
+＃Pragma surface surf Lambert
+ENDCF
+2.这套表示使用的是自己写的光照模型lsyLightModel，并且使用了顶点处理函数vert
+CGPROGRAM
+＃pragma surface surf lsyLightModel vertex:vert
+ENDCG
+
+
+
+
+
+
 Unity ShaderLab编写的基本语法：
 
 
@@ -21,6 +46,51 @@ Cube - 即Cube map texture（立方体纹理），简单说就是6张有联系�
 Range(min, max) - 一个介于最小值和最大值之间的浮点数，一般用来当作调整Shader某些特性的参数（比如透明度渲染的截止值可以是从0至1的值等）；
 Float - 任意一个浮点数；
 Vector - 一个四维数；
+
+
+
+
+# Shader的模板结构：
+
+
+Unity的Shader   属性Properties
+                子着色器SubShader   通道path
+                Fallback 
+
+
+===============================================
+
+Unity提供的内置文件和变量：
+
+
+Unity提供了很多内置文件，包含了提前定义的函数、变量和宏等。
+
+
+内置包含文件：类似于C++的include。在Unity中，包含文件的后缀是.cginc。
+这样我们就可以使用该包含文件为我们提供的变量和函数。
+
+CGPROGRAM
+
+//...
+
+#include "UnityCG.cginc"
+
+//...
+
+EndCG
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

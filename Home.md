@@ -39,3 +39,6 @@ AssertBundle将资源达成多个A/B包，通过网络下载新的A/B包代替�
 ## 具体知识点：
 
 * ### Google Protobuf在Socket通信中的作用
+
+
+http://changxianjie.com/tag/%e9%9d%a2%e5%90%91%e7%bb%84%e4%bb%b6%e5%bc%80%e5%8f%91/
